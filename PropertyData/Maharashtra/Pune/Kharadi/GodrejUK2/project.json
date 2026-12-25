@@ -1,0 +1,174 @@
+{
+  "name": "Godrej UK2",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "sources": {
+    "housiey": {
+      "url": "https://housiey.com/projects/godrej-uk2",
+      "locality": "Kharadi",
+      "details": {
+        "project_main_heading": "Godrej UK2 Kharadi",
+        "project_desc": "Godrej Properties Launch - Godrej UK2 Kharadi, 16 Acres, 12 Towers, G+26 Floors, 3BHK, 4BHK  [1189 -1769 ] sqft. On Upper Kharadi Main Road, Kharadi, Pune.",
+        "land_parcel": 16,
+        "no_of_towers": 12,
+        "no_of_floors": "G+26",
+        "config": "4BHK,3BHK",
+        "target_possession": "01 December 2030",
+        "rera_possession": "01 December 2031",
+        "area_range_min": 1189,
+        "area_range_max": 1769,
+        "overall_price_range": "2.40 Cr - 3.55 Cr",
+        "availability_status": "Available",
+        "builder_name": "Godrej Properties",
+        "builder_established_year": "1990",
+        "litigation_exist": "No",
+        "updated_at": "2026-12-24T08:57:28.000Z",
+        "about": "<p>Godrej Properties Kharadi Project Overview<br>Godrej UK2 Kharadi will be constructed on 16 acres of land parcel, 12 towers with G+26 floors having 3BHK &amp; 4BHK premium residences.<br><br>Godrej UK2 location<br>Project is located On Upper Kharadi Main Road, Kharadi, Pune with -<br>Eon IT Park - 3.2km<br>Poddar International School - 350m<br>Reliance Smart- 4.4km<br><br>Godrej UK2 Kharadi Amenities<br>First is Internal amenities - Vitrified tiles, Granite Kitchen, Earthquake resistance, Video door, Digital lock, DG backup, Solar Heater, SS railing, Fire-fighting &amp; many more<br><br>Godrej Properties Kharadi External Amenities<br>Project has 50+ luxurious amenities with likes of -<br>Swimming Pool<br>Club House<br>Senior Citizen Area<br>Gymnasium<br>Multipurpose Court &amp; Many More<br><br>Godrej Properties UK2 Kharadi Parking -<br>Project has two types of car parking facility<br>1) Basement<br>2) Ground<br><br>Godrej UK2 floor plan<br>Tower floor plans will have 4 flats,2 lifts &amp; 2 staircases on each floor<br><br>Godrej UK2 Possession -<br>Rera Possession - December 2031<br>Target Possession - December 2030<br><br>Carpet Area &amp; Floor Plan<br>Godrej UK2 project has 3BHK &amp; 4BHK premium residences with -<br>3BHK - (1189 to 1200) sqft<br>4BHK - 1769 sqft<br><br>Maintenance -<br>Godrej UK2 Pune Project maintenance varies with the configuration and the carpet area which are as follows-<br>3BHK - Rs (4000 - 4500) per month<br>4BHK - Rs 6000 per month<br><br>Godrej UK2 Pune project sample flat is ready to view at the site.<br><br>Godrej UK2 kharadi price &amp; its details can be found in the price section &amp; Godrej UK2 kharadi brochure can be downloaded from the link mentioned below. Project has been praised by the home buyers &amp; Godrej Properties Kharadi review is 4 out of 5 from over all the clients who have visited the site.</p>",
+        "location": {
+          "sub_locality": "Ubale Nagar",
+          "street": "On Upper Kharadi Main Road, Kharadi, Pune.",
+          "highlights": "Eon IT Park - 3.2km,Poddar International School - 350m,Reliance Smart- 4.4km",
+          "lat": "18.5626875",
+          "lng": "73.9634375"
+        },
+        "amenities": [
+          "Digital Lock",
+          "Video Door Phone",
+          "Vitrified Tiles",
+          "Granite Kitchen Platform",
+          "Stainless Steel Sink",
+          "D.G Backup",
+          "Solar Water Heater",
+          "Fire Fighting",
+          "Swimming Pool",
+          "Club House",
+          "Kids Play Area",
+          "Jogging Track",
+          "Garden",
+          "Multi Purpose Court",
+          "Senior Citizen Area",
+          "Cricket Pitch",
+          "Multi Purpose Lawn",
+          "Amphitheater",
+          "Indoor games",
+          "party lawn",
+          "Gymnasium"
+        ],
+        "pros": [
+          "<ol><li>The project is being developed by Godrej Properties, a well-established brand recognized for timely delivery and high-quality construction standards.</li><li>The project is strategically positioned in a prime location, offering excellent connectivity to the metro station, EON IT Park, and Reliance Mart.</li><li>The project offers generously sized carpet areas across 3BHK configurations, which are increasingly rare in the current market. This makes it an ideal choice for buyers who prefer spacious homes.</li></ol>"
+        ],
+        "cons": [
+          "<ol><li>The towers are positioned facing each other, which limits the view for garden-facing apartments. This layout compromises privacy and reduces natural sunlight and ventilation, especially for the lower-floor garden-facing units</li></ol>"
+        ],
+        "units": [
+          {
+            "type": "3BHK",
+            "carpet_area_sqft": 1189,
+            "price_inr": 24000000,
+            "parking": "1",
+            "availability": "Available"
+          },
+          {
+            "type": "3BHK",
+            "carpet_area_sqft": 1200,
+            "price_inr": 24400000,
+            "parking": "1",
+            "availability": "Available"
+          },
+          {
+            "type": "4BHK",
+            "carpet_area_sqft": 1769,
+            "price_inr": 35500000,
+            "parking": "2",
+            "availability": "Available"
+          }
+        ],
+        "payment_schemes": [
+          {
+            "name": "CLP ( Construction Link plan)",
+            "description": "Regular Standard Slabwise Payment  as per construction, Maximum loan possible up to 90%"
+          }
+        ],
+        "rera": [
+          {
+            "number": "NA",
+            "link": ""
+          }
+        ],
+        "videos": [
+          "https://youtu.be/mMt1xGhKz2s"
+        ]
+      },
+      "files": [
+        {
+          "path": "Images/Housiey/MasterPlans/master-plan-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065030786-992598904-1024w.webp",
+          "bytes": 23106,
+          "sha256": "37dae3a14556b47bf662760c881caa767baa0562ab0f831a45a7f0f23f46efb5"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065036137-830468659-1024w.webp",
+          "bytes": 35394,
+          "sha256": "4401bf2160a96efd0f3a609a5518fa07a73ea0070878913e1d1138e6c2451560"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3bhk-1189-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1781854004916-483440692.webp",
+          "bytes": 673598,
+          "sha256": "daa3be7301624c517983fefbf213092d3556d2c0f723dadc927afc9f57e381b4"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065023161-992894735-1024w.webp",
+          "bytes": 15876,
+          "sha256": "48f4747367d018c8f39ef5d48b654d9de626384cda60a500b14bb6bf73629c2d"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-02.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065023875-801022655-1024w.webp",
+          "bytes": 10726,
+          "sha256": "bea5fa34b2ebeecb5b5ee1e01bbfde60b26fdda594304a220f44844dcfc49ac7"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-03.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065024539-213466885-1024w.webp",
+          "bytes": 16232,
+          "sha256": "df0120a1b76f8090c1fc5e17c981918b5f0d8fb4332415d2ae9a22993ee8b639"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-04.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065025230-121954786-1024w.webp",
+          "bytes": 9186,
+          "sha256": "f324901e1cce32d102d58432d459ede7532c56b0ac88839950bdecd4cc1ab8a7"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-05.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1790065025911-461912319-1024w.webp",
+          "bytes": 10740,
+          "sha256": "ae3afeac35554883a514d0ad484df2be536a134370001081b15be42ff17e1d29"
+        },
+        {
+          "path": "Documents/Housiey/brochure-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/Coming_Soon_PDF.pdf",
+          "bytes": 1281826,
+          "sha256": "9800ccbd824b442f00f2bab5459bba91346f624155f337edd955e294d230e394"
+        },
+        {
+          "path": "Documents/Housiey/price-sheet-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/godrej-uk2_price_sheet_1798097070643-877985542.pdf",
+          "bytes": 30956,
+          "sha256": "fa9279ff78b1bcbd17c160156ad3bd380fe245d4099a24ef90a4b71e875fa419"
+        },
+        {
+          "path": "Documents/Housiey/payment-schedule-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/godrej-uk2_payment_schedule_1798097070644-679528287.pdf",
+          "bytes": 45431,
+          "sha256": "4eca30987e377d2b752ce908c42a9727d2e0ce37179c6ec2890ba5b4ae04998c"
+        }
+      ],
+      "collected_at": "2026-12-24T20:09:37"
+    }
+  }
+}

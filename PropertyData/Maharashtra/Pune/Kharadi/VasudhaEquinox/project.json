@@ -1,0 +1,35 @@
+{
+  "name": "Vasudha Equinox",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "sources": {
+    "magicbricks": {
+      "url": "https://www.magicbricks.com/vasudha-equinox-kharadi-pune-pdpid-4d4235303236303434",
+      "locality": "Kharadi",
+      "details": {
+        "about": " <table><tbody><tr><td>Vasudha Equinox Status</td><td>Ready To Move</td></tr></tbody></table> Vasudha Equinox in Kharadi, Pune, offers high end to luxurious properties within the price range of $priceRange. The luxurious project is designed and developed by Vasudha Landmarks, that is known for delivering quality projects. Currently, the project is in Ready To Move stage. Vasudha Equinox has not been granted its commencement certificate. The address of this smartly planned project is 34, Old Mumbai - Pune Hwy, Chikhalwadi, Bopodi, Pune, Maharashtra. The pincode for this project is 411014.  ",
+        "builder_name": "Vasudha Landmarks",
+        "location": {
+          "street": "34, Old Mumbai - Pune Hwy, Chikhalwadi, Bopodi, Pune, Maharashtra",
+          "pincode": "411014",
+          "lat": "18.5669791",
+          "lng": "73.8387779999999"
+        },
+        "amenities": [
+          "Vaastu Compliant",
+          "Lift",
+          "Security",
+          "Reserved Parking",
+          "Visitor Parking",
+          "RO Water System",
+          "Air Conditioned",
+          "Internet/Wi-Fi Connectivity"
+        ],
+        "status": "Ready To Move"
+      },
+      "files": [],
+      "collected_at": "2026-12-24T20:21:46"
+    }
+  }
+}

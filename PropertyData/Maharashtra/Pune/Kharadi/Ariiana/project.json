@@ -1,0 +1,188 @@
+{
+  "name": "Ariiana",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "sources": {
+    "proptiger": {
+      "url": "https://www.proptiger.com/pune/kharadi/raviraj-realty-ariiana-501343",
+      "locality": "Kharadi",
+      "details": {
+        "about": "Ariiana is the residential project of Raviraj Group,Located at Kharadi,Pune.Every Apartment is skillfully planned and designed to utilize maximum space and to provide cross ventilation and sunlight which is vital for healthy living.The lush green surroundings makes every moment of your life worth living.All our efforts in our life are aimed at making our family happy.We strive hard to provide them a peaceful, secure and luxurious lifestyle.",
+        "builder_name": "Raviraj Realty",
+        "location": {
+          "street": "Kharadi, Pune",
+          "lat": 18.53939819,
+          "lng": 73.93421173
+        },
+        "status": "Completed",
+        "config": "2 BHK Apartment",
+        "land_parcel": 1,
+        "no_of_units": 47,
+        "launch_date": "2011-03-31",
+        "target_possession": "2014-11-30",
+        "rera": [
+          {
+            "number": "Rera Not Applicable"
+          }
+        ],
+        "amenities": [
+          "Children's play area",
+          "Rain Water Harvesting",
+          "Intercom",
+          "Power Backup",
+          "Party Lawn",
+          "Fire Fighting System",
+          "24X7 Water Supply",
+          "Acupressure Center",
+          "Cctv",
+          "Lift Available",
+          "24 X 7 Security",
+          "Car Parking",
+          "Gymnasium",
+          "Jogging Track",
+          "Vaastu Compliant",
+          "Club House",
+          "Swimming Pool",
+          "Staff Quarter",
+          "Landscape Garden and Tree Planting",
+          "Maintenance_Staff",
+          "Indoor_Games",
+          "Water Storage",
+          "Visitor Parking",
+          "Squash Court",
+          "Tennis Court",
+          "Conference Room",
+          "24 Hours Water Supply",
+          "Fire Fighting System",
+          "Fire Sprinklers",
+          "Internet/Wi-Fi",
+          "Service Lift",
+          "Reserved Parking"
+        ],
+        "specifications": {
+          "Fittings": {
+            "Kitchen": "Granite platform with stainless steel sink",
+            "Toilets": "Branded CP Fittings and Sanitary Ware"
+          },
+          "Doors": {
+            "Internal": "Designer Doors"
+          },
+          "Flooring": {
+            "Master Bedroom": "RAK/Laminated Wooden Flooring",
+            "Balcony": "Vitrified Tiles",
+            "Kitchen": "Vitrified Tiles",
+            "Other Bedroom": "Vitrified Tiles",
+            "Living/Dining": "Vitrified Tiles",
+            "Toilets": "Vitrified Tiles"
+          },
+          "Windows": "Powder Coated Aluminium Sliding",
+          "Walls": {
+            "Kitchen": "Designer Tiles Dado",
+            "Toilets": "Designer Tiles Dado",
+            "Interior": "POP Finish",
+            "Exterior": "Acrylic Paint"
+          }
+        },
+        "units": [
+          {
+            "type": "2BHK+2T (1,087 sq ft)",
+            "carpet_area_sqft": null,
+            "price_inr": null
+          },
+          {
+            "type": "2BHK+2T (1,114 sq ft)",
+            "carpet_area_sqft": null,
+            "price_inr": null
+          },
+          {
+            "type": "2BHK+2T (1,130 sq ft)",
+            "carpet_area_sqft": null,
+            "price_inr": null
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "Images/PropTiger/Photos/photo-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/6/ariiana-images-for-elevation-of-raviraj-ariiana-733450.jpeg",
+          "bytes": 546898,
+          "sha256": "3f2bc67e4f2db01dbdf2c5908fb2ce92dd8509ae4f8b592c2b52e3c920eb0fb0"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-02.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/6/ariiana-images-for-elevation-of-raviraj-ariiana-733449.jpeg",
+          "bytes": 443389,
+          "sha256": "8976dc5b5da1dfc886b2451afebc16ab2eaa51f07dc3fc98c7a05d0da9d63bd3"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/80/ariiana-children-s-play-area-104535780.jpeg",
+          "bytes": 232871,
+          "sha256": "759d2fab23bc127e393ec3eb65bd3826ffddbba8f1fd8ddba1aae5f342554d79"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-02.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/80/ariiana-landscaped-gardens-104535779.jpeg",
+          "bytes": 109562,
+          "sha256": "106cfd30fbdc144e654b0b93e593e0442e7f08628ef30fba70d2ba67ac712f0c"
+        },
+        {
+          "path": "Images/PropTiger/MasterPlans/location-plan-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/5/ariiana-images-for-location-plan-of-raviraj-ariiana-602210.jpeg",
+          "bytes": 722651,
+          "sha256": "2e8fb7914ded09270f6f2b3ca3f9b5536498037219cc7bee1ea612edd471a71f"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-03.jpeg",
+          "source_url": "https://im.proptiger.com/1/1343/4/ariiana-images-for-layout-plan-of-raviraj-ariiana-262472.jpeg",
+          "bytes": 88942,
+          "sha256": "0e7b9ee2964a7c110fbf7c4da24ef50ea7d64c56f02cf6a71fe657e5dfe4fd9e"
+        },
+        {
+          "path": "Images/PropTiger/FloorPlans/cluster-plan-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/2/ariiana-ariiana-cluster-plan-419525.jpeg",
+          "bytes": 145828,
+          "sha256": "8b6e1bcdde72168efd64655acaa75752e2fdd205949146719f9df5510bd47dec"
+        },
+        {
+          "path": "Images/PropTiger/FloorPlans/cluster-plan-02.jpeg",
+          "source_url": "https://im.proptiger.com/1/501343/2/ariiana-ariiana-cluster-plan-419523.jpeg",
+          "bytes": 131326,
+          "sha256": "b0877c80e7059bd3c9e876adacc37cb9c6a31bf33b9023c5fd43f5625296dde7"
+        },
+        {
+          "path": "Images/PropTiger/FloorPlans/cluster-plan-03.jpeg",
+          "source_url": "https://im.proptiger.com/1/1343/2/ariiana-ariiana-cluster-plan-238358.jpeg",
+          "bytes": 86157,
+          "sha256": "aa529023528289b9171d99c2089d44ced25f01eae334361ae13ca8de886b5bed"
+        },
+        {
+          "path": "Images/PropTiger/UnitPlans/unit-plan-01.jpeg",
+          "source_url": "https://im.proptiger.com/2/957/12/raviraj-ariiana-floor-plan-2bhk-2t-1087-sq-ft-198612.jpeg",
+          "bytes": 58008,
+          "sha256": "e1a4f694ad1c5ec1d56b8f5be9cccc982d14d9d369041737e1fb756795b9dbbe"
+        },
+        {
+          "path": "Images/PropTiger/UnitPlans/unit-plan-02.jpeg",
+          "source_url": "https://im.proptiger.com/2/5067919/12/ariiana-floor-plan-floor-plan-111295380.jpeg",
+          "bytes": 76599,
+          "sha256": "c0687bf344832db11eefd5ff29e464028d769b5979c33b9f12570629b5612735"
+        },
+        {
+          "path": "Images/PropTiger/UnitPlans/unit-plan-03.jpeg",
+          "source_url": "https://im.proptiger.com/2/5264906/12/raviraj-realty-ariiana-2bhk-2t-1-130-sq-ft-22377545.jpeg",
+          "bytes": 1173824,
+          "sha256": "c524382a220ac28c8c5a2d7f8c7e6959db26e74df168c652e99c37f3f64c81a6"
+        },
+        {
+          "path": "Documents/PropTiger/brochure-01.pdf",
+          "source_url": "https://im.proptiger.com/2/1/501343/104/101121251.pdf",
+          "bytes": 4360712,
+          "sha256": "6ddf937bb20a5b3b35536c331cde0ac0ff712eddf9b3a1b5a9575adade06848f"
+        }
+      ],
+      "collected_at": "2026-12-24T20:22:35"
+    }
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "name": "Gera Island of Joy",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "sources": {
+    "housiey": {
+      "url": "https://housiey.com/projects/gera-island-of-joy",
+      "locality": "Kharadi",
+      "details": {
+        "project_main_heading": "Gera Island of Joy Kharadi",
+        "project_desc": "Gera Developer Launch - 12.5 Acre, 9 Tower, G+3P+30Floor, 2BHK, 3BHK, 3BHK Duplex, 3.5BHK, 4BHK [676-1830]sqft - Near Eon IT Park Road, Kharadi, Pune",
+        "land_parcel": 12.5,
+        "no_of_towers": 9,
+        "no_of_floors": "G+3P+30",
+        "config": "3BHK Duplex,3.5BHK,4BHK,3BHK,2BHK",
+        "target_possession": "01 December 2028",
+        "rera_possession": "01 October 2029",
+        "area_range_min": 676,
+        "area_range_max": 1830,
+        "overall_price_range": "1.50 Cr - 2.41 Cr",
+        "availability_status": "Available",
+        "builder_name": "Gera Developer",
+        "builder_established_year": "1970",
+        "litigation_exist": "No",
+        "updated_at": "2026-12-22T08:24:31.000Z",
+        "about": "<p>Gera Island of Joy<br>Gera Kharadi Project Overview<br>Gera Island of Joy Project will be constructed on 12.5 acres of land parcel, 9 towers with G+3P+30 floors having 2BHK, 3BHK, 3.5BHK, 3BHK Duplex &amp; 4BHK premium residences .<br><br>Gera Island of Joy location<br>Project is located Near Eon IT Park Road, Kharadi, Pune. with -<br>Dhole Patil Collage - 1.7km<br>Reliance Smart - 2.1km<br>Mundhwa - Kharadi Road - 2.6km<br><br>Gera Island of Joy Kharadi Project Amenities<br>First is Internal amenities -<br>Vitrified Tiles, Granite Kitchen Platform, SS Sink, Power Coated Aluminum Sliding Window, Generator Backup &amp; many more<br><br>Gera Developer Kharadi External Amenities<br>Project has 30+ luxurious amenities with likes of -<br>Clubhouse<br>Gymnasium<br>Swimming Pool<br>Kids Play Area<br>Jogging Track &amp; Many More<br><br>Gera Developer Island of Joy Kharadi Parking -<br>Project has one type of car parking facility -<br>1) Podium<br><br>Gera Island of Joy Possession -<br>RERA Possession - October 2029<br>Target Possession - December 2028<br><br>Carpet Area &amp; Floor Plan<br>Island of Joy project has 2BHK, 3BHK, 3BHK Duplex, 3.5BHK, 4BHK premium residences with -<br>2BHK - (676 to 828) sqft<br>3BHK - (1064 to 1134) sqft<br>3BHK Duplex - (1140 to 1302) sqft<br>3.5BHK - (1330 to 1505) sqft<br>4BHK - 1830 sqft<br><br>Maintenance -<br>Gera Island of Joy Pune Project maintenance varies with the configuration and the carpet area which are as follows-<br>2BHK - Rs (3800 - 4200) per month<br>3BHK - Rs (4700 - 5700) per month<br>3BHK Duplex - Rs (5700 - 6700) per month<br>3.5BHK - Rs 6700 per month<br>4BHK - Rs 9100 per month<br><br>Gera Island Of Joy project sample flat is ready to view at the site.<br><br>Island of Joy Kharadi Prices &amp; its details can be found in the price section &amp; Gera Island of Joy Kharadi brochure can be downloaded from the link mentioned below. Project has been praised by the home buyers &amp; Gera Developer Kharadi review is 4 out of 5 from over all the clients who have visited the site.</p>",
+        "location": {
+          "sub_locality": "Manjari Budruk",
+          "street": "Near Eon IT Park Road, Kharadi, Pune.",
+          "highlights": "Dhole Patil Collage - 1.7km,Reliance Smart - 2.1km,Mundhwa - Kharadi Road - 2.6km",
+          "lat": "18.5427212",
+          "lng": "73.97375869999999"
+        },
+        "amenities": [
+          "Video Door Phone",
+          "Vitrified Tiles",
+          "Jaguar Fittings",
+          "Granite Kitchen Platform",
+          "Stainless Steel Sink",
+          "Branded Fittings",
+          "Exhaust Fan",
+          "Inverter Backup",
+          "Club House",
+          "Kids Play Area",
+          "Jogging Track",
+          "Garden",
+          "Kids Pool",
+          "Squash Court",
+          "Net Cricket",
+          "Tennis Court",
+          "Skating Rink",
+          "Open Gym",
+          "Cricket Bowling machine",
+          "Toddlers Play Area",
+          "Seating Area",
+          "Pool deck",
+          "Cycling Track",
+          "Table Tennis",
+          "Reading Book",
+          "Pet Park",
+          "Indoor games",
+          "party lawn",
+          "Badminton Court",
+          "Gymnasium",
+          "Sky Cafeteria",
+          "Mini Theatre",
+          "Car charging Station",
+          "Multi purpose hall"
+        ],
+        "pros": [
+          "<ol><li>The project is being developed by Gera Developments ensuring timely possession and excellent construction quality.</li><li>The project offers large carpet areas, especially in the 2BHK unit, which are increasingly rare in the current market where most builders focus on smaller layouts. If you prefer spacious homes, this project is an excellent choice for you.</li><li>The apartments feature large balcony areas, which are rare to find in current projects. If spacious balconies are important to you, this project is an ideal fit.</li></ol>"
+        ],
+        "cons": [
+          "<ol><li>The towers are positioned facing each other, which obstructs the view from the garden-facing apartments. This arrangement also compromises privacy and reduces sunlight and ventilation</li></ol>"
+        ],
+        "units": [
+          {
+            "type": "2BHK",
+            "carpet_area_sqft": 828,
+            "price_inr": 12000000,
+            "parking": "1",
+            "availability": "Sold Out"
+          },
+          {
+            "type": "2BHK",
+            "carpet_area_sqft": 676,
+            "price_inr": 9400000,
+            "parking": "1",
+            "availability": "Sold Out"
+          },
+          {
+            "type": "2BHK",
+            "carpet_area_sqft": 721,
+            "price_inr": 10100000,
+            "parking": "1",
+            "availability": "Sold Out"
+          },
+          {
+            "type": "3BHK",
+            "carpet_area_sqft": 1064,
+            "price_inr": 15000000,
+            "parking": "1",
+            "availability": "Available"
+          },
+          {
+            "type": "3BHK",
+            "carpet_area_sqft": 1134,
+            "price_inr": 16300000,
+            "parking": "1",
+            "availability": "Available"
+          },
+          {
+            "type": "3.5BHK",
+            "carpet_area_sqft": 1330,
+            "price_inr": 20400000,
+            "parking": "2",
+            "availability": "Available"
+          },
+          {
+            "type": "3.5BHK",
+            "carpet_area_sqft": 1505,
+            "price_inr": 22500000,
+            "parking": "2",
+            "availability": "Available"
+          },
+          {
+            "type": "3BHK Duplex",
+            "carpet_area_sqft": 1140,
+            "price_inr": 18300000,
+            "parking": "2",
+            "availability": "Available"
+          },
+          {
+            "type": "3BHK Duplex",
+            "carpet_area_sqft": 1302,
+            "price_inr": 21300000,
+            "parking": "2",
+            "availability": "Available"
+          },
+          {
+            "type": "4BHK",
+            "carpet_area_sqft": 1830,
+            "price_inr": 24100000,
+            "parking": "2",
+            "availability": "Limited Inventory"
+          }
+        ],
+        "payment_schemes": [
+          {
+            "name": "CLP ( Construction Link plan)",
+            "description": "Regular Standard Slabwise Payment  as per construction, Maximum loan possible up to 90%"
+          }
+        ],
+        "rera": [
+          {
+            "number": "P52100052259",
+            "link": "https://maharerait.maharashtra.gov.in/project/view/41421"
+          },
+          {
+            "number": "P52100052474",
+            "link": "https://maharerait.maharashtra.gov.in/project/view/41585"
+          },
+          {
+            "number": "P52100056106",
+            "link": "https://maharerait.maharashtra.gov.in/project/view/43805"
+          }
+        ],
+        "videos": [
+          "https://youtu.be/6WokPNio3Ww",
+          "https://youtu.be/thla9_nJRkI",
+          "https://youtu.be/MJcx0rmbZtM",
+          "https://youtu.be/NhMg4eEl8GA",
+          "https://youtu.be/MhaV4rvm63E",
+          "https://youtu.be/y5zq0n7AO_I",
+          "https://youtu.be/iP0TnC5nlnQ",
+          "https://youtu.be/GYFxDvdqGvI"
+        ],
+        "virtual_tour": "https://kuula.co/share/collection/7JX6Y?logo=1&info=0&logosize=128&fs=1&vr=1&sd=1&initload=0&autorotate=1.05&autop=10&autopalt=1&thumbs=1",
+        "online_3d_views": [
+          "https://kuula.co/share/collection/7JX6Y?logo=1"
+        ]
+      },
+      "files": [
+        {
+          "path": "Images/Housiey/MasterPlans/master-plan-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Master_Plan--1727788852046-img.webp",
+          "bytes": 650904,
+          "sha256": "4234566e99cd3cf3e069f470e6d4d2b065dfdadeba4084be9e1ea7d285db1a16"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Floor_Plan--1695365911936-img.webp",
+          "bytes": 62160,
+          "sha256": "64ec972d29dd74398910a766e711a876fbbbf97197eaa074f60f76d78a89c20c"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-02.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Floor_Plan_--1695365912167-img.webp",
+          "bytes": 67802,
+          "sha256": "e5622341fcb1a335db7afd4369778350c260862a74a2ca9cb4a7a385aa0ea6ba"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-03.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Refuge_Floor_Plan--1695365912979-img.webp",
+          "bytes": 74156,
+          "sha256": "79355ff0aeb1e5305a2522f3ae9dc017fe0c257c653daf3224bee966f8be0267"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-04.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Refuge_Even_Floor_Plan--1695365913436-img.webp",
+          "bytes": 66530,
+          "sha256": "4dd0d1273e5cd1b699003fbcc5fdf355cfb869eab888d2d4c3a894a880f38de4"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-05.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Refuge_Floor_Plan_--1695365913596-img.webp",
+          "bytes": 68054,
+          "sha256": "fc411810de874563dba9e2f553f8fe6552aa710e977527f2f3d8de99d40c8dda"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-06.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Refuge_Odd_Floor_Plan---1695365913911-img.webp",
+          "bytes": 73334,
+          "sha256": "d93223fea5af9b652adaa70aefe4302a8a8b7df4c09967989c60eeb568f76a1f"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-07.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Typical_Floor_Plan_--1695365914208-img.webp",
+          "bytes": 69326,
+          "sha256": "6c45e716a4b4ce5bac096a550b4899b7e97cf9bc642cbc8583e050fe65f6a800"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-08.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Typical_Floor_Plan_---1695365914453-img.webp",
+          "bytes": 76712,
+          "sha256": "56f6093a966777ca762b8db70000e6d05105d634540ea61dccd747cd4e2f8817"
+        },
+        {
+          "path": "Images/Housiey/FloorPlans/floor-plan-09.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Refuge_Odd_Floor_Plan--1695365915108-img.webp",
+          "bytes": 68210,
+          "sha256": "1984f87532f1e34c1e3a93a21ce997addc162501f4a4de1bc95861f0b4e27b58"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/2bhk-828-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_2_BHK_828_Sqft_Unit_Plan--1727442485034-img.webp",
+          "bytes": 56800,
+          "sha256": "0a49f199815a9a4662e053c3a7b8565f20fffcaa44e7fdd0c74a2b785988c555"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/2bhk-676-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_2_BHK_676_Sqft_Unit_Plan--1727442485147-img.webp",
+          "bytes": 56014,
+          "sha256": "846f175b097398de3f70bce4687f0ca1b879cb730af4b8694cb9646451341b75"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/2bhk-721-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/image_0_1790670594379-492887754.webp",
+          "bytes": 110274,
+          "sha256": "63f48bc2a45573578fdcc106bf89cddaa354aeee5a7f48492e4a6781591b1207"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3bhk-1064-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/coming_soon/coming_soon-crest_1781854004916-483440692.webp",
+          "bytes": 673598,
+          "sha256": "daa3be7301624c517983fefbf213092d3556d2c0f723dadc927afc9f57e381b4"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3bhk-1134-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_3_BHK_1130_Sqft_Unit_Plan--1727442485094-img.webp",
+          "bytes": 40816,
+          "sha256": "8a862ad3327f15bfc69c070cde76490d5e3913f9cb47a69cd57dee43985fb9af"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3-5bhk-1505-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_3--1734693106215-img.webp",
+          "bytes": 58906,
+          "sha256": "64470afed196db1c3ee34e37a7a8616ac2052f1107221481d8e94fb80d2dde48"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3bhk-duplex-1140-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_3_BHK_Duplex_1140_Sqft_Unit_Plan--1727442485306-img.webp",
+          "bytes": 97452,
+          "sha256": "542af7f7f7f04a85ff730e36a458795d35584ebbeabc3fd927ef685996e4b45b"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/3bhk-duplex-1302-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_3_BHK_Duplex_1302_Sqft_Unit_Plan--1727442485391-img.webp",
+          "bytes": 100434,
+          "sha256": "c52846997604866ec5d8203f9d17a949df80d50c6178dd811dd9e360d832aaef"
+        },
+        {
+          "path": "Images/Housiey/UnitPlans/4bhk-1830-sqft-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/unit_plans/Gera_Island_Of_Joy_4_BHK_1830_Sqft_Unit_Plan--1727442485503-img.webp",
+          "bytes": 71014,
+          "sha256": "1509064270cd1f160394fa6f6f3d63ba5611cc054a9bd5c8bc51fb874ab37eef"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Elevation_--1727443024690-img.webp",
+          "bytes": 301482,
+          "sha256": "d00e4558cce1009eb8147f018a4b6ec2e624fd1dd6263ff3e4ccb9c6ac207da9"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-02.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Elevation--1695363994913-img.webp",
+          "bytes": 81412,
+          "sha256": "1f87abf1f8ad0d48b5187bb13e4742c1c5cf556ee4f4d992e1ae1a9abd10c695"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-03.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Elevation_Side_View---1695363995237-img.webp",
+          "bytes": 108882,
+          "sha256": "2c55027758984b8a9fc72dcc07fa01dfaf8e756f7dd4a90dae82f34f6e51207e"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-04.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Amenities---1695364103053-img.webp",
+          "bytes": 55098,
+          "sha256": "16d8106f283812cc07d3753d59e9bae3a5eacdbbe60b6d673f4d9aa80c1537c3"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-05.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Elevation-Top_View--1727439564590-img.webp",
+          "bytes": 66208,
+          "sha256": "2f4cb048c6489f2827ae3ad425020b66dbb8568b13719268237ba50c6b858814"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-06.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Elevation--1727443043008-img.webp",
+          "bytes": 88282,
+          "sha256": "4996f41a831d692f7561ecbce2cae5a6d83f3838d52b050247a75085c09559a7"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-07.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Amenities--1727443043081-img.webp",
+          "bytes": 616768,
+          "sha256": "114997e858ead49d1bcf7b336a1c32baef7ce398e3730dce22005faa02bdd333"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-08.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/Gera_Island_Of_Joy_Location_Map--1727443043522-img.webp",
+          "bytes": 184900,
+          "sha256": "9c6fdb5fac4ce21c656e0e2b8e9133b26619cdd0fb175bce7a9cc5b3cba18774"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-09.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/gera-island-of-joy_1746864381159-557942775.webp",
+          "bytes": 346914,
+          "sha256": "0599be85a2adaf29788fb9209107ff6776e68933a9072c29a4f58a0c69a214b0"
+        },
+        {
+          "path": "Images/Housiey/Photos/photo-10.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_images/gera-island-of-joy_1746864382022-729138628.webp",
+          "bytes": 361107,
+          "sha256": "7187a42c4bb343a1cc0225e0f8e94a8085f11c10655104708af061ce28287a38"
+        },
+        {
+          "path": "Documents/Housiey/brochure-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/gera-island-of-joy_brochure.pdf",
+          "bytes": 17496530,
+          "sha256": "3bc628429b30c002d9b9a5cef51a09213088b46dc44a30d7bee6136f307fe641"
+        },
+        {
+          "path": "Documents/Housiey/price-sheet-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/gera-island-of-joy_price_sheet_1797592875083-337646820.pdf",
+          "bytes": 252523,
+          "sha256": "0edbcdafac9ec5604d1e327a2ebce3587126d8dfa16c807eddcc38aab414d1ed"
+        },
+        {
+          "path": "Documents/Housiey/plan-kit-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/gera-island-of-joy_plan_kit.pdf",
+          "bytes": 25552445,
+          "sha256": "f40720176c662e008f5c95c4f08acb54114238ae3297c101976279855ffccdae"
+        },
+        {
+          "path": "Documents/Housiey/payment-schedule-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/docs/gera-island-of-joy_payment_schedule_1752221543441-930596959.pdf",
+          "bytes": 161234,
+          "sha256": "057cbda555a42776bf9de179caceacfee44ce6b4a38b44f7ad685dc2f64e4bc5"
+        },
+        {
+          "path": "Documents/Housiey/rera-qr-01.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/RERA-QR-images/Gera Island of Joy--1727440245058-img.webp",
+          "bytes": 5362,
+          "sha256": "7ee817caafb0c73219d91e4df6c5fd248b20125ef96c70fdcd7ac87083a19943"
+        },
+        {
+          "path": "Documents/Housiey/rera-qr-02.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/RERA-QR-images/P52100052474--1734679467880-img.webp",
+          "bytes": 5580,
+          "sha256": "6733f4801d44e781f5c6a67025801d5a12d7ccba632bfe42d933d4ae18151c47"
+        },
+        {
+          "path": "Documents/Housiey/rera-qr-03.webp",
+          "source_url": "https://resources.housiey.com/admin/uploads/RERA-QR-images/P52100056106--1734679467903-img.webp",
+          "bytes": 5452,
+          "sha256": "992bb545882831f7fd3711f13dc521f313922f82be0557e43595882073a1547e"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-commencement-certificate-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066339205-947401956.pdf",
+          "bytes": 631423,
+          "sha256": "ab2f99702c9e311b2374124f1a66685bf40b1c0b74741a42e2c5cc080bd0b7c8"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-legal-title-report-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066339334-419843506.pdf",
+          "bytes": 2935339,
+          "sha256": "02277994ecaaa73c85b7f0c84091bac2a6fecad7811c3598cdd9d8a57296afcd"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-building-plan-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066339478-45766422.pdf",
+          "bytes": 2592953,
+          "sha256": "932dcfc288aa8220dd8dbc1c8dde90dda43bce634c5d18edfc300ea1950ce4ee"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-allotment-letter-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066339647-117275059.pdf",
+          "bytes": 691241,
+          "sha256": "746e75fae56727c91fc503027e9b8dc4bc2370d542947278617b7695e9c02915"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-sale-agreement-01.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066339986-26320824.pdf",
+          "bytes": 566891,
+          "sha256": "28b6b9162ab881772293110f76f347d018868552145a4a4bacb80f6f3f96920d"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-commencement-certificate-02.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340071-247229118.pdf",
+          "bytes": 631423,
+          "sha256": "2bdd7501d4278e281f165ce3b2e50b43aafdd74cb3b25df998f3d1c3a2e8e103"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-legal-title-report-02.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340174-666994044.pdf",
+          "bytes": 2935339,
+          "sha256": "26e9a4ee099dda965ed9615adadd6174b5cb5a46f3834b3efdf1b6b75d382471"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-building-plan-02.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340322-849535739.pdf",
+          "bytes": 2592953,
+          "sha256": "8ab39ff43c051fa9cd326b08d8c4205d8df3112b944d924759626d5772b951f3"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-allotment-letter-02.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340461-284942059.pdf",
+          "bytes": 226162,
+          "sha256": "fe8118284ab39c29dd77faa7f782a733ed06d28f34bf87bc67d311c1680c77f0"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-sale-agreement-02.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340723-453957545.pdf",
+          "bytes": 574433,
+          "sha256": "4e2e7df315d800d96762c2dc665d12aa9ed4d61133cc6384c4904498a7074570"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-commencement-certificate-03.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340804-638502553.pdf",
+          "bytes": 2331286,
+          "sha256": "9da5e69227c1cd40e057ea8e1e9318613d4fe9d89bed39a4ba5dec6f26285142"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-legal-title-report-03.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066340923-146562451.pdf",
+          "bytes": 2992008,
+          "sha256": "f709c4197f6822514a6f2739c321ab8457867bcafb2b4d066fa62e9a024b29be"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-building-plan-03.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066341036-834631839.pdf",
+          "bytes": 2117202,
+          "sha256": "795811479077dbd53ce6c0560201a6866c79b7711873e1aea3a846d24993da5a"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-allotment-letter-03.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066341172-354237993.pdf",
+          "bytes": 254463,
+          "sha256": "1c61b96ce55176f43c39c79fcda48b6a786edd7cde14577328cfdf1775fcf1cd"
+        },
+        {
+          "path": "Documents/Housiey/Legal/gera-island-of-joy-proforma-sale-agreement-03.pdf",
+          "source_url": "https://resources.housiey.com/admin/uploads/project_legal_docs/811_1764066341371-630371473.pdf",
+          "bytes": 575174,
+          "sha256": "7a11f03a2c4f678fb712257dbd10e53344d8565126c73154200c9ded100686da"
+        }
+      ],
+      "collected_at": "2026-12-24T20:11:39"
+    }
+  }
+}

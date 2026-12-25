@@ -1,0 +1,197 @@
+{
+  "name": "Tuscan Estate Phase I and Phase II",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "sources": {
+    "proptiger": {
+      "url": "https://www.proptiger.com/pune/kharadi/kolte-patil-developers-tuscan-estate-phase-i-and-phase-ii-501229",
+      "locality": "Kharadi",
+      "details": {
+        "about": "Kolte Patil project Tuscan Estate Phase I and Phase II is registered on rera with following RERA Id:-P52100000439(Tuscan Estate).&nbsp;&nbsp;<br /> Kolte Patil is coming up with its new project Tuscan Estate Phase I and Phase II in Pune strategically located in Kharadi one of the prime suburbs of Pune. Tuscan Estate Phase I and Phase II spreads over 13 acre of land area comes with exclusive 3 and 4 Bedroom. With amazing highlights and alluring lifestyle; the Collage Homes at Tuscan Estate Phase I and Phase II reminds you constantly of the moments that speaks for itself, the moments that you don't want to miss, the moments that defines who you are, the moments that you have captured deep inside your heart.",
+        "builder_name": "Kolte Patil Developers",
+        "location": {
+          "street": "Kharadi, Pune",
+          "lat": 18.55533981,
+          "lng": 73.94221497
+        },
+        "status": "Completed",
+        "config": "3 BHK Apartment",
+        "area_range_min": 1220,
+        "area_range_max": 1220,
+        "land_parcel": 13,
+        "no_of_units": 338,
+        "launch_date": "2010-04-30",
+        "target_possession": "2016-11-30",
+        "amenities": [
+          "Gymnasium",
+          "Swimming Pool",
+          "Children's play area",
+          "Club House",
+          "Jogging Track",
+          "24 X 7 Security",
+          "24 X 7 Security",
+          "Steam Room",
+          "Yoga/Meditation Area",
+          "Children'S Play Area",
+          "Senior Citizen Siteout",
+          "Landscape Garden And Tree Planting",
+          "Acupressure Center",
+          "Senior Citizen Siteout",
+          "Creche/Day Care",
+          "Party Lawn",
+          "Power Backup",
+          "Lift Available",
+          "Rain Water Harvesting",
+          "Car Parking",
+          "Vaastu Compliant",
+          "Staff Quarter",
+          "Shopping Mall",
+          "School",
+          "Hospital",
+          "ATM",
+          "Multipurpose Room",
+          "Indoor Games",
+          "Yoga/Meditation Area",
+          "Amphitheater",
+          "Leisure Areas "
+        ],
+        "specifications": {
+          "Fittings": {
+            "Kitchen": "Granite Platform with Stainless Steel Sink",
+            "Toilets": "Branded CP Fittings and Sanitary Ware"
+          },
+          "Flooring": {
+            "Master Bedroom": "RAK/Laminated Wooden Flooring",
+            "Balcony": "Vitrified Tiles",
+            "Kitchen": "Vitrified Tiles",
+            "Other Bedroom": "Vitrified Tiles",
+            "Living/Dining": "Vitrified Tiles",
+            "Toilets": "Vitrified Tiles"
+          },
+          "Walls": {
+            "Interior": "Oil Bound Distemper"
+          }
+        },
+        "units": [
+          {
+            "type": "3BHK+3T (1,220 sq ft)",
+            "carpet_area_sqft": 1220,
+            "price_inr": null
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "Images/PropTiger/Photos/photo-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/6/kolte-patil-tuscan-estate-elevation-778956.jpeg",
+          "bytes": 378952,
+          "sha256": "4b6e2274634b25a3a4cefb6b58188bcdb8ab1c867d7d204f6e5f30757689c320"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-02.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/6/tuscan-estate-kolte-patil-tuscan-estate-289320.jpeg",
+          "bytes": 95180,
+          "sha256": "a2d487faa4db3753aebbf8d085cdf87f68bf5759e4c13da285311d8bd4422e81"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-03.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/6/tuscan-estate-kolte-patil-tuscan-estate-277467.jpeg",
+          "bytes": 71998,
+          "sha256": "bfa3ed794dd03ca0318260f631ebd9bbc4cecc13d0d43287dc6a1007bbb16920"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-04.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/6/tuscan-estate-kolte-patil-tuscan-estate-275044.jpeg",
+          "bytes": 100952,
+          "sha256": "906a23a2e8ee545686dbdca18264d98a38284795d8b456a6bf375446a97edb4e"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/80/tuscan-estate-others-4561240.jpeg",
+          "bytes": 580034,
+          "sha256": "926c9546af710fd50d0be5e15b84df3697d003830b7cbecaf7d46fb84f12215b"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-02.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/80/tuscan-estate-sports-facility-4561239.jpeg",
+          "bytes": 507009,
+          "sha256": "9258b319e9aac20fa69822a268a273ef338416b7a6a7b2118072044d40edde30"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-03.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/80/tuscan-estate-swimming-pool-4561238.jpeg",
+          "bytes": 616926,
+          "sha256": "dad03726547e904b9d91d1d78206484ca7f26b4c5ab48e1ff2ab3e7ab9649d63"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-04.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/80/tuscan-estate-others-4561237.jpeg",
+          "bytes": 580034,
+          "sha256": "926c9546af710fd50d0be5e15b84df3697d003830b7cbecaf7d46fb84f12215b"
+        },
+        {
+          "path": "Images/PropTiger/Photos/amenity-05.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/80/tuscan-estate-others-4561236.jpeg",
+          "bytes": 345845,
+          "sha256": "1d913e22df4ed9b068a569e0101ef51716adb63d7826aa5ef02c5855377f462c"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-05.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-living-area-4560706.jpeg",
+          "bytes": 244380,
+          "sha256": "34cf3c368ce01c8f1fd8df666842f9a4564c107ae878b2fabdcc0fa61b5f5e01"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-06.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-bedroom-4560705.jpeg",
+          "bytes": 214065,
+          "sha256": "407687f9b9ecbb699401541f42fb044b5bb028f4f73099553345f4a9cb9167eb"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-07.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-dining-area-4560704.jpeg",
+          "bytes": 266103,
+          "sha256": "2ea3851e9de62a7354a64a0dfe8b288e7efd46cd1f9ac868f5c518f9eda52f25"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-08.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-living-area-4560703.jpeg",
+          "bytes": 260167,
+          "sha256": "67e7743f8e73ee79774a7062224589958d75734554070938ecdc79de97f8a103"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-09.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-bathroom-4560702.jpeg",
+          "bytes": 247033,
+          "sha256": "13865bf46daf50aa2f5244d4c43d2b4351aacaddd6d985257d72a14951efc5db"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-10.jpeg",
+          "source_url": "https://im.proptiger.com/1/501229/81/tuscan-estate-bedroom-4560701.jpeg",
+          "bytes": 228024,
+          "sha256": "4ac1ee8388ea030ed0a7576b8eb52e8191efd7d7c2df883ace0b0cc14f60c20f"
+        },
+        {
+          "path": "Images/PropTiger/MasterPlans/location-plan-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/5/kolte-patil-tuscan-estate-location-plan-217632.jpeg",
+          "bytes": 64089,
+          "sha256": "ca5ef0e16a9f1cf1e633341cc9bbbb55461ef3cad10e446e89170f0b23775953"
+        },
+        {
+          "path": "Images/PropTiger/Photos/photo-11.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/4/kolte-patil-tuscan-estate-layout-plan-217633.jpeg",
+          "bytes": 199859,
+          "sha256": "b86422e0b1b1c4d2299a005c814f6091c9add7c81a23c1e1c2cdfe965c130dd7"
+        },
+        {
+          "path": "Documents/PropTiger/payment-plan-01.jpeg",
+          "source_url": "https://im.proptiger.com/1/1229/8/kolte-patil-tuscan-estate-payment-plan-308109.jpeg",
+          "bytes": 110567,
+          "sha256": "55d00fa5b8957f724ac63fbb043f3e7c65d327f2f08d080d87fa64458a78dcbe"
+        }
+      ],
+      "collected_at": "2026-12-24T20:22:18"
+    }
+  }
+}
